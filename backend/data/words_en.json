@@ -1,0 +1,18 @@
+[
+  {"id": 1, "target": "Blue", "translation": "Blau", "hint": "Blow"},
+  {"id": 2, "target": "Red", "translation": "Rot", "hint": "Roht"},
+  {"id": 3, "target": "Green", "translation": "Grün", "hint": "Groon"},
+  {"id": 4, "target": "Happy", "translation": "Glücklich", "hint": "Glook-lish"},
+  {"id": 5, "target": "Sad", "translation": "Traurig", "hint": "Trow-rig"},
+  {"id": 6, "target": "Big", "translation": "Groß", "hint": "Gross"},
+  {"id": 7, "target": "Small", "translation": "Klein", "hint": "Kline"},
+  {"id": 8, "target": "Fast", "translation": "Schnell", "hint": "Shnell"},
+  {"id": 9, "target": "Slow", "translation": "Langsam", "hint": "Lang-zahm"},
+  {"id": 10, "target": "New", "translation": "Neu", "hint": "Noy"},
+  {"id": 11, "target": "Old", "translation": "Alt", "hint": "Alt"},
+  {"id": 12, "target": "Hot", "translation": "Heiß", "hint": "Hice"},
+  {"id": 13, "target": "Cold", "translation": "Kalt", "hint": "Kalt"},
+  {"id": 14, "target": "Good", "translation": "Gut", "hint": "Goot"},
+  {"id": 15, "target": "Bad", "translation": "Schlecht", "hint": "Shlesht"},
+  {"id": 16, "target": "Name", "translation": "naameh", "hint": "nah-muh"}
+]

@@ -1,0 +1,17 @@
+[
+  {"id": 1, "target": "At a restaurant: Order a glass of water", "translation": "Im Restaurant: Bestellen Sie ein Glas Wasser", "expected": "I would like a glass of water please"},
+  {"id": 2, "target": "Asking for directions: Ask where the museum is", "translation": "Nach dem Weg fragen: Fragen Sie, wo das Museum ist", "expected": "Where is the museum"},
+  {"id": 3, "target": "Introducing yourself: Say your name and where you live", "translation": "Sich vorstellen: Sagen Sie Ihren Namen und wo Sie wohnen", "expected": "My name is John and I live in Berlin"},
+  {"id": 4, "target": "Shopping: Ask how much the shirt costs", "translation": "Einkaufen: Fragen Sie, wie viel das Hemd kostet", "expected": "How much does this shirt cost"},
+  {"id": 5, "target": "At the doctor: Say you have a headache", "translation": "Beim Arzt: Sagen Sie, dass Sie Kopfschmerzen haben", "expected": "I have a headache"},
+  {"id": 6, "target": "Meeting a friend: Suggest going to the cinema", "translation": "Einen Freund treffen: Schlagen Sie vor, ins Kino zu gehen", "expected": "Let's go to the cinema"},
+  {"id": 7, "target": "On the phone: Ask to speak with Maria", "translation": "Am Telefon: Fragen Sie, ob Sie mit Maria sprechen können", "expected": "Can I speak to Maria please"},
+  {"id": 8, "target": "At the airport: Ask where the gate is", "translation": "Am Flughafen: Fragen Sie, wo das Gate ist", "expected": "Where is the gate"},
+  {"id": 9, "target": "In a taxi: Give the address to the driver", "translation": "Im Taxi: Geben Sie dem Fahrer die Adresse", "expected": "Please take me to the central station"},
+  {"id": 10, "target": "At school: Ask for a pen", "translation": "In der Schule: Fragen Sie nach einem Stift", "expected": "Can I borrow a pen"},
+  {"id": 11, "target": "At the hotel: Check in to your room", "translation": "Im Hotel: Checken Sie in Ihr Zimmer ein", "expected": "I have a reservation under the name Smith"},
+  {"id": 12, "target": "Weather: Ask if it will rain today", "translation": "Wetter: Fragen Sie, ob es heute regnen wird", "expected": "Will it rain today"},
+  {"id": 13, "target": "Hobies: Say you like playing guitar", "translation": "Hobbys: Sagen Sie, dass Sie gerne Gitarre spielen", "expected": "I like playing the guitar"},
+  {"id": 14, "target": "Time: Ask what time it is", "translation": "Zeit: Fragen Sie, wie spät es ist", "expected": "What time is it"},
+  {"id": 15, "target": "Job interview: Say you are very motivated", "translation": "Vorstellungsgespräch: Sagen Sie, dass Sie sehr motiviert sind", "expected": "I am very motivated to work here"}
+]

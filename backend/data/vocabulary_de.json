@@ -1,0 +1,17 @@
+[
+  {"id": 1, "target": "Apfel", "translation": "Apple", "hint": "A-p-p-l-e"},
+  {"id": 2, "target": "Brot", "translation": "Bread", "hint": "Bred"},
+  {"id": 3, "target": "Wasser", "translation": "Water", "hint": "Wah-ter"},
+  {"id": 4, "target": "Schule", "translation": "School", "hint": "Skool"},
+  {"id": 5, "target": "Haus", "translation": "House", "hint": "Howse"},
+  {"id": 6, "target": "Buch", "translation": "Book", "hint": "Buk"},
+  {"id": 7, "target": "Auto", "translation": "Car", "hint": "Kar"},
+  {"id": 8, "target": "Baum", "translation": "Tree", "hint": "Tree"},
+  {"id": 9, "target": "Freund", "translation": "Friend", "hint": "Frend"},
+  {"id": 10, "target": "Arbeit", "translation": "Work", "hint": "Wurk"},
+  {"id": 11, "target": "Tisch", "translation": "Table", "hint": "Tay-bl"},
+  {"id": 12, "target": "Stuhl", "translation": "Chair", "hint": "Chair"},
+  {"id": 13, "target": "Computer", "translation": "Computer", "hint": "Com-pyu-ter"},
+  {"id": 14, "target": "Telefon", "translation": "Phone", "hint": "Fone"},
+  {"id": 15, "target": "Sonne", "translation": "Sun", "hint": "Sun"}
+]

@@ -1,0 +1,17 @@
+[
+  {"id": 1, "target": "I love learning languages", "translation": "Ich liebe es Sprachen zu lernen", "expected": "I love learning languages"},
+  {"id": 2, "target": "Where is the train station?", "translation": "Wo ist der Bahnhof?", "expected": "Where is the train station"},
+  {"id": 3, "target": "How are you today?", "translation": "Wie geht es dir heute?", "expected": "How are you today"},
+  {"id": 4, "target": "I would like to order a coffee", "translation": "Ich möchte einen Kaffee bestellen", "expected": "I would like to order a coffee"},
+  {"id": 5, "target": "The weather is beautiful", "translation": "Das Wetter ist wunderschön", "expected": "The weather is beautiful"},
+  {"id": 6, "target": "What is your name?", "translation": "Wie heißt du?", "expected": "What is your name"},
+  {"id": 7, "target": "I am from Germany", "translation": "Ich komme aus Deutschland", "expected": "I am from Germany"},
+  {"id": 8, "target": "Can you help me?", "translation": "Kannst du mir helfen?", "expected": "Can you help me"},
+  {"id": 9, "target": "Have a nice day", "translation": "Schönen Tag noch", "expected": "Have a nice day"},
+  {"id": 10, "target": "See you later", "translation": "Bis später", "expected": "See you later"},
+  {"id": 11, "target": "Thank you very much", "translation": "Vielen Dank", "expected": "Thank you very much"},
+  {"id": 12, "target": "Excuse me, please", "translation": "Entschuldigung bitte", "expected": "Excuse me please"},
+  {"id": 13, "target": "I am learning German", "translation": "Ich lerne Deutsch", "expected": "I am learning German"},
+  {"id": 14, "target": "Do you speak English?", "translation": "Sprechen Sie Englisch?", "expected": "Do you speak English"},
+  {"id": 15, "target": "I don't understand", "translation": "Ich verstehe nicht", "expected": "I don't understand"}
+]
